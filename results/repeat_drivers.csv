@@ -1,0 +1,23 @@
+,,customers,repeaters,repeat_rate,ci_low,ci_high
+Reordered in first 30 days,no,49074,749,0.0153,0.0142,0.0164
+Reordered in first 30 days,yes,902,45,0.0499,0.0375,0.0661
+Review of first order,1-2★,5724,73,0.0128,0.0102,0.016
+Review of first order,3★,4076,61,0.015,0.0117,0.0192
+Review of first order,4★,9652,145,0.015,0.0128,0.0176
+Review of first order,5★,28228,485,0.0172,0.0157,0.0188
+Review of first order,no review yet,2296,30,0.0131,0.0092,0.0186
+Delivery of first order,delivered in 8-30 days,32909,516,0.0157,0.0144,0.0171
+Delivery of first order,delivered in ≤7 days,12708,223,0.0175,0.0154,0.02
+Delivery of first order,delivered late,1040,18,0.0173,0.011,0.0272
+Delivery of first order,not delivered yet,1440,14,0.0097,0.0058,0.0163
+Delivery of first order,"not delivered, late",1879,23,0.0122,0.0082,0.0183
+First order value (BRL),< 50,8555,143,0.0167,0.0142,0.0197
+First order value (BRL),50-100,15426,221,0.0143,0.0126,0.0163
+First order value (BRL),100-200,15903,259,0.0163,0.0144,0.0184
+First order value (BRL),200-500,7991,146,0.0183,0.0156,0.0214
+First order value (BRL),500+,2101,25,0.0119,0.0081,0.0175
+Customer region,Central-West,2904,42,0.0145,0.0107,0.0195
+Customer region,North,1049,14,0.0133,0.008,0.0223
+Customer region,Northeast,4998,64,0.0128,0.01,0.0163
+Customer region,South,7384,106,0.0144,0.0119,0.0173
+Customer region,Southeast,33641,568,0.0169,0.0156,0.0183

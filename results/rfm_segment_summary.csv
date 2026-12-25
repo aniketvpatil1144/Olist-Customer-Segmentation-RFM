@@ -1,0 +1,9 @@
+segment,customers,avg_recency_days,avg_orders,avg_spend,total_spend,pct_customers,pct_value,recommended_action
+New high spenders,14647,97.695,1.0,303.071,4439081.71,0.154,0.282,Turn into a second purchase in the next 60 days: thank-you note and a related-category offer
+Big spenders at risk,13988,400.925,1.0,309.117,4323930.19,0.147,0.275,Highest-value win-back: personal message with related products; test any discount on a holdout first
+Cooling down,18387,226.249,1.0,152.035,2795473.9,0.194,0.178,Reminder plus a time-limited offer before they go quiet
+Lost,22968,402.188,1.0,72.767,1671306.14,0.242,0.106,Low-cost reactivation only (one email). Do not spend much
+New customers,22106,95.648,1.0,73.081,1615519.88,0.233,0.103,"Onboarding journey: delivery follow-up, how-to content, related-product reminder"
+Champions,1013,94.762,2.186,371.719,376551.44,0.011,0.024,"Reward and protect: early access, loyalty perks. Ask for reviews and referrals"
+Lapsed repeat buyers,1036,388.617,2.079,295.486,306123.93,0.011,0.019,"Win back: they bought twice before, so a personal 'we miss you' offer"
+Loyal,838,188.586,2.07,247.661,207539.84,0.009,0.013,Cross-sell related categories. Small loyalty rewards
